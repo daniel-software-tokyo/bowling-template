@@ -36,6 +36,9 @@
 リポジトリを作成したら自動で研修課題がissueに作成されます。
 issueを元に作業を進めていきましょう。
 
+※GitHubEnterpriseの場合、リソースの都合でIssueが自動作成されないので、手でIssue追加する必要があります。  
+`./docs/sessions/sessionX.md`を見て、Titleを`sessionX`、descriptionをファイルの中身の組合せでIssue作成してください。
+
 1. issueを元に課題用のブランチを切る
     - ブランチ名は`feat/`始まりで作業内容をハイフン区切りの英文でブランチ作成してください。
         - ブランチ名のルールがあります。
