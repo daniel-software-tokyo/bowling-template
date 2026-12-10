@@ -99,3 +99,5 @@ UpgradeLog*.XML
 OrderSystem/App_Data/Excel/
 PaymentSystem/App_Data/Excel/
 /.vs/
+**/.vs/
+/packages/
